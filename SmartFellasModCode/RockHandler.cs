@@ -1,4 +1,5 @@
 ﻿using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
 using StardewModdingAPI;
 using StardewModdingAPI.Events;
 using StardewValley;
@@ -15,8 +16,10 @@ namespace SmartFellasMod
         private const string RockQualifiedId = "(F)" + RockItemId;
         private const string RockLocationName = "SmartFellas.AscensionCode.Content_Mountain_Peak";
         private const string SpawnedFlag = "SmartFellas.AscensionCode/RockSpawned";
-        
+        private IModHelper Helper;
+        private ModData modData;
         private readonly IMonitor Monitor;
+        
 
         // used to animate the rock
         private const int FrameSize = 16;
@@ -30,9 +33,12 @@ namespace SmartFellasMod
         private static readonly Rectangle IdleRect = new(0, 0, FrameSize, FrameSize);
 
 
-        public RockHandler(IMonitor monitor)
+        public RockHandler(IMonitor monitor,IModHelper Helper)
         {
+            this.Helper = Helper;
             this.Monitor = monitor;
+            modData = new ModData();
+
         }
 
         /// <summary>
@@ -42,6 +48,7 @@ namespace SmartFellasMod
         /// <param name="e"></param>
         public void OnDayStarted(object? sender, DayStartedEventArgs e)
         {
+            this.Helper.Data.WriteSaveData("example-key", modData);
             if (!Context.IsWorldReady) return;
 
             Utility.ForEachLocation(location =>
@@ -145,12 +152,25 @@ namespace SmartFellasMod
         }
         public void TriggerPickupAnimation(Farmer player, Item item)
         {
-            player.completelyStopAnimatingOrDoingAction();
-            player.faceDirection(Game1.down); // Optional: force player to face forward
-            player.FarmerSprite.animateOnce(130,150f,4);
-            // This forces the temporary frame and locks player control for the duration
+            this.Monitor.Log($"{modData.ReachedEnd}", LogLevel.Info);
+            if (modData.ReachedEnd == false)
+            {
+                player.completelyStopAnimatingOrDoingAction();
+                player.faceDirection(Game1.down); // Optional: force player to face forward
+                player.FarmerSprite.animateOnce(130, 150f, 4);
+                // This forces the temporary frame and locks player control for the duration
 
-            player.currentLocation.playSound("jingle1");
+                player.currentLocation.playSound("jingle1");
+                modData.ReachedEnd = true;
+                this.Helper.Data.WriteGlobalData("example-key", modData);
+                this.Monitor.Log($"awdawdawdawd", LogLevel.Info);
+            }
+
+        }
+
+        public sealed class ModData
+        {
+            public bool ReachedEnd { get; set; } = false;
         }
     }
 }
