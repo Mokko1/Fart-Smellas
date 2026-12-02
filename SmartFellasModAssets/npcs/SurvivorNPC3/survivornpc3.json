@@ -1,0 +1,52 @@
+{
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "Characters/{{ModId}}_SurvivorNPC3",
+      "FromFile": "npcs/Survivornpc3/sprites.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/{{ModId}}_SurvivorNPC3",
+      "FromFile": "npcs/Survivornpc3/portraits.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Dialogue/{{ModId}}_SurvivorNPC3",
+      "FromFile": "npcs/Survivornpc3/dialogue.json"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/schedules/{{ModId}}_SurvivorNPC3",
+      "FromFile": "npcs/Survivornpc3/schedule.json"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "{{ModId}}_SurvivorNPC3": {
+          "DisplayName": "Clarise",
+          "BirthSeason": "Winter",
+          "BirthDay": 20,
+          "HomeRegion": "Other",
+          "Gender": "Female",
+          "Age": "Adult",
+          "CanBeRomanced": false,
+          "CanReceiveGifts": false,
+          "TextureName": "{{ModId}}_SurvivorNPC3",
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "{{ModId}}_BaseCamp",
+              "Tile": {
+                "X": 500,
+                "Y": 500
+              },
+              "Direction": "down"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
