@@ -15,7 +15,8 @@ namespace SmartFellasMod
         private RockHandler rockHandler;
         private BlockingHandler blockingHandler;
         private EventHandler eventHandler;
-        private DialogueHandler dialogueHandler;        
+        private DialogueHandler dialogueHandler;
+        private RecipeChest recipeChest;
 
         /*********
         ** Public methods
@@ -31,6 +32,7 @@ namespace SmartFellasMod
             eventHandler = new EventHandler(this.Monitor);
             dialogueHandler = new DialogueHandler(this.Monitor);
             blockingHandler = new BlockingHandler(this.Monitor);
+            recipeChest = new RecipeChest(this.Monitor);
 
 
             // Path to the assets mod

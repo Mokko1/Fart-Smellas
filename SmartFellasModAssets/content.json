@@ -79,6 +79,11 @@
     },
     {
       "Action": "Load",
+      "Target": "Maps/{{ModId}}_Mountain_Cave",
+      "FromFile": "Maps/mountain_cave.tmx"
+    },
+    {
+      "Action": "Load",
       "Target": "Maps/{{ModId}}_Mountain_Peak",
       "FromFile": "Maps/mountain_peak.tmx"
     },
@@ -192,32 +197,37 @@
             "MapPath": "Maps/{{ModId}}_mountain_4"
           }
         },
-      "{{ModId}}_BaseCamp": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_baseCamp"
-        }
-      },
-      "{{ModId}}_Tent_Left": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_tent_left"
-        }
-      },
-      "{{ModId}}_Tent_Right": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_tent_right"
-        }
-      },
-      "{{ModId}}_Mountain_Peak": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_Mountain_Peak"
-        }
-      },
-      "{{ModId}}_Mountain_1": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_mountain_1"
+        "{{ModId}}_Mountain_Cave": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_mountain_cave"
+          }
+        },
+        "{{ModId}}_BaseCamp": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_baseCamp"
+          }
+        },
+        "{{ModId}}_Tent_Left": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_tent_left"
+          }
+        },
+        "{{ModId}}_Tent_Right": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_tent_right"
+          }
+        },
+        "{{ModId}}_Mountain_Peak": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_Mountain_Peak"
+          }
+        },
+        "{{ModId}}_Mountain_1": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_mountain_1"
+          }
         }
       }
-    }
     },
     {
       "Action": "Load",
