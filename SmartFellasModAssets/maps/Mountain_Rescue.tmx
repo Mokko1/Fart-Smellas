@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="left-up" width="48" height="32" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="1">
+ <properties>
+  <property name="LocationContext" value="SmartFellas.AscensionCode.Content_AlwaysSnow"/>
+  <property name="Outdoors" type="bool" value="true"/>
+  <property name="OxygenDeprivation" type="float" value="1.7"/>
+  <property name="Warp" value="-1 12 SmartFellas.AscensionCode.Content_Mountain_3 47 14"/>
+ </properties>
  <tileset firstgid="1" name="custom_spritesheet" tilewidth="16" tileheight="16" tilecount="25" columns="5">
   <image source="custom_spritesheet.png" width="80" height="80"/>
  </tileset>
