@@ -250,14 +250,16 @@
       "Action": "EditData",
       "Target": "Data/Hats",
       "Entries": {
-        "{{ModId}}_Basic_Oxygen_Mask": "{{ModId}}_Basic_Oxygen_Mask/Helps you breathe at high altitudes./false/false//Basic Oxygen Mask/0/{{ModId}}_OxygenMaskSprite"
+        "{{ModId}}_Basic_Oxygen_Mask": "{{ModId}}_Basic_Oxygen_Mask/Helps you breathe at high altitudes./false/false//Basic Oxygen Mask/0/{{ModId}}_OxygenMaskSprite",
+        "{{ModId}}_Advanced_Oxygen_Mask": "{{ModId}}_Advanced_Oxygen_Mask/A sturdier mask to help you breathe at high altitudes./false/false//Advanced Oxygen Mask/0/{{ModId}}_OxygenMaskSprite"
       }
     },
     {
       "Action": "EditData",
       "Target": "Data/CraftingRecipes",
       "Entries": {
-        "{{ModId}}_Basic_Oxygen_Mask": "388 20 335 1/Home/(H){{ModId}}_Basic_Oxygen_Mask/false/nononaughty/Basic Oxygen Mask"
+        "{{ModId}}_Basic_Oxygen_Mask": "388 20 335 1/Home/(H){{ModId}}_Basic_Oxygen_Mask/false/nononaughty/Basic Oxygen Mask",
+        "{{ModId}}_Advanced_Oxygen_Mask": "388 50 336 1 335 3 84 1/Home/(H){{ModId}}_Advanced_Oxygen_Mask/false/nononaughty2/Advanced Oxygen Mask"
       }
     },
     {

@@ -61,6 +61,8 @@ namespace SmartFellasMod
             helper.Events.Display.RenderedHud += oxygenManager.RenderOxygenHud;
             helper.Events.Input.ButtonPressed += dialogueHandler.OnButtonPressed;
 
+            GameLocation.RegisterTileAction("SmartFellas_LearnRecipe", recipeChest.LearnRecipe);
+
             // Create the console command
             helper.ConsoleCommands.Add(
                 name: "set_oxygen",

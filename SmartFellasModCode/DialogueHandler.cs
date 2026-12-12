@@ -117,8 +117,8 @@ namespace SmartFellasMod
 
                         // Only give the mask if the player doesn't have it to remove playtesting errors
                         Game1.playSound("newRecipe");
-                        if (!Game1.player.craftingRecipes.ContainsKey("SmartFellas.AscensionCode.Content_Basic_Oxygen_Mask"))
-                            Game1.player.craftingRecipes.Add("SmartFellas.AscensionCode.Content_Basic_Oxygen_Mask", 0);
+                        if (!Game1.player.craftingRecipes.ContainsKey(ModConstants.ContentPackId + "_Basic_Oxygen_Mask"))
+                            Game1.player.craftingRecipes.Add(ModConstants.ContentPackId + "_Basic_Oxygen_Mask", 0);
 
                         // Give the player a quest for crafting the mask
                         Game1.player.addQuest("OxygenMaskCraft");

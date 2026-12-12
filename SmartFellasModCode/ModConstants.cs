@@ -27,3 +27,5 @@ namespace SmartFellasMod
         public static EnemyLoadingState EnemyMapLoaded { get { return enemyMapLoaded; } set { enemyMapLoaded = value; } }
     }
 }
+
+//debug warp SmartFellas.AscensionCode.Content_Mountain_Cave 28 29
