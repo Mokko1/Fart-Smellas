@@ -72,12 +72,10 @@ namespace SmartFellasMod
             {
                 if (oxygenProtectionLevel != 0)
                 {
-                    oxygenProtectionLevel = 0.0f;
+                    oxygenProtectionLevel = 0f;
                     SetAdjustedDeprivationLevel();
                     currentHatName = "";
                 }
-
-                oxygenProtectionLevel = 0f;
                 return;
             }
             else if (currentHatName == playerHat.Name)
