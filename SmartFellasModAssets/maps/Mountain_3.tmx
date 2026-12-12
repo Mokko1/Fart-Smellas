@@ -4,7 +4,7 @@
   <property name="LocationContext" value="SmartFellas.AscensionCode.Content_AlwaysSnow"/>
   <property name="Outdoors" type="bool" value="true"/>
   <property name="OxygenDeprivation" type="float" value="1.1"/>
-  <property name="Warp" value="23 31 SmartFellas.AscensionCode.Content_Mountain_2 7 1 24 31 SmartFellas.AscensionCode.Content_Mountain_2 7 1 25 31 SmartFellas.AscensionCode.Content_Mountain_2 7 1 21 0 SmartFellas.AscensionCode.Content_Mountain_4 1 30 22 0 SmartFellas.AscensionCode.Content_Mountain_4 2 30 23 0 SmartFellas.AscensionCode.Content_Mountain_4 3 30"/>
+  <property name="Warp" value="23 31 SmartFellas.AscensionCode.Content_Mountain_2 7 1 24 31 SmartFellas.AscensionCode.Content_Mountain_2 7 1 25 31 SmartFellas.AscensionCode.Content_Mountain_2 7 1 21 0 SmartFellas.AscensionCode.Content_Mountain_4 1 30 22 0 SmartFellas.AscensionCode.Content_Mountain_4 2 30 23 0 SmartFellas.AscensionCode.Content_Mountain_4 3 30 48 14 SmartFellas.AscensionCode.Content_Mountain_Rescue 0 12 48 15 SmartFellas.AscensionCode.Content_Mountain_Rescue 0 12"/>
  </properties>
  <tileset firstgid="1" source="spring_outdoorsTileSheet.tsx"/>
  <tileset firstgid="1976" source="winter_outdoorsTileSheet.tsx"/>
