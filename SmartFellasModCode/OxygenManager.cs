@@ -54,7 +54,8 @@ namespace SmartFellasMod
         // the deprivation value will be subtracted by the protection value to get actual deprivation amount
         private readonly Dictionary<string, float> OxygenMaskProtection = new()
         {
-            [$"{ModConstants.ContentPackId}_Basic_Oxygen_Mask"] = 0.3f
+            [$"{ModConstants.ContentPackId}_Basic_Oxygen_Mask"] = 0.2f,
+            [$"{ModConstants.ContentPackId}_Advanced_Oxygen_Mask"] = 0.5f
         };
 
         /// <summary>
@@ -71,11 +72,10 @@ namespace SmartFellasMod
             {
                 if (oxygenProtectionLevel != 0)
                 {
+                    oxygenProtectionLevel = 0f;
                     SetAdjustedDeprivationLevel();
                     currentHatName = "";
                 }
-
-                oxygenProtectionLevel = 0f;
                 return;
             }
             else if (currentHatName == playerHat.Name)
@@ -151,7 +151,7 @@ namespace SmartFellasMod
             if (!currentLocation.Contains("SmartFellas"))
                 return;
             currentLocation = currentLocation.Substring(currentLocation.LastIndexOf("SmartFellas.AscensionCode.Content_") + 34);
-                string[] validLocations = {"BaseCamp", "Mountain_1", "Mountain_2", "Mountain_3", "Mountain_4", "Mountain_Peak" };
+                string[] validLocations = {"BaseCamp", "Mountain_1", "Mountain_2", "Mountain_3", "Mountain_4", "Mountain_Cave", "Mountain_Peak" };
 
             if (!validLocations.Contains(currentLocation))
                 return;

@@ -87,6 +87,11 @@
     },
     {
       "Action": "Load",
+      "Target": "Maps/{{ModId}}_Mountain_Cave",
+      "FromFile": "Maps/mountain_cave.tmx"
+    },
+    {
+      "Action": "Load",
       "Target": "Maps/{{ModId}}_Mountain_Peak",
       "FromFile": "Maps/mountain_peak.tmx"
     },
@@ -200,37 +205,42 @@
             "MapPath": "Maps/{{ModId}}_mountain_4"
           }
         },
-      "{{ModId}}_BaseCamp": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_baseCamp"
-        }
-      },
-      "{{ModId}}_Tent_Left": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_tent_left"
-        }
-      },
-      "{{ModId}}_Tent_Right": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_tent_right"
-        }
-      },
-      "{{ModId}}_Mountain_Peak": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_Mountain_Peak"
-        }
-      },      
-      "{{ModId}}_Mountain_Rescue": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_Mountain_Rescue"
-        }
-      },
-      "{{ModId}}_Mountain_1": {
-        "CreateOnLoad": {
-          "MapPath": "Maps/{{ModId}}_mountain_1"
+        "{{ModId}}_Mountain_Cave": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_mountain_cave"
+          }
+        },
+        "{{ModId}}_Mountain_Rescue": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_Mountain_Rescue"
+          }
+        },
+        "{{ModId}}_BaseCamp": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_baseCamp"
+          }
+        },
+        "{{ModId}}_Tent_Left": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_tent_left"
+          }
+        },
+        "{{ModId}}_Tent_Right": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_tent_right"
+          }
+        },
+        "{{ModId}}_Mountain_Peak": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_Mountain_Peak"
+          }
+        },
+        "{{ModId}}_Mountain_1": {
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_mountain_1"
+          }
         }
       }
-    }
     },
     {
       "Action": "Load",
@@ -253,14 +263,16 @@
       "Action": "EditData",
       "Target": "Data/Hats",
       "Entries": {
-        "{{ModId}}_Basic_Oxygen_Mask": "{{ModId}}_Basic_Oxygen_Mask/Helps you breathe at high altitudes./false/false//Basic Oxygen Mask/0/{{ModId}}_OxygenMaskSprite"
+        "{{ModId}}_Basic_Oxygen_Mask": "{{ModId}}_Basic_Oxygen_Mask/Helps you breathe at high altitudes./false/false//Basic Oxygen Mask/0/{{ModId}}_OxygenMaskSprite",
+        "{{ModId}}_Advanced_Oxygen_Mask": "{{ModId}}_Advanced_Oxygen_Mask/A sturdier mask to help you breathe at high altitudes./false/false//Advanced Oxygen Mask/0/{{ModId}}_OxygenMaskSprite"
       }
     },
     {
       "Action": "EditData",
       "Target": "Data/CraftingRecipes",
       "Entries": {
-        "{{ModId}}_Basic_Oxygen_Mask": "388 20 335 1/Home/(H){{ModId}}_Basic_Oxygen_Mask/false/nononaughty/Basic Oxygen Mask"
+        "{{ModId}}_Basic_Oxygen_Mask": "388 20 335 1/Home/(H){{ModId}}_Basic_Oxygen_Mask/false/nononaughty/Basic Oxygen Mask",
+        "{{ModId}}_Advanced_Oxygen_Mask": "388 50 336 1 335 3 84 1/Home/(H){{ModId}}_Advanced_Oxygen_Mask/false/nononaughty2/Advanced Oxygen Mask"
       }
     },
     {

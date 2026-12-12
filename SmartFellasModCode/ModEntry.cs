@@ -15,7 +15,8 @@ namespace SmartFellasMod
         private RockHandler rockHandler;
         private BlockingHandler blockingHandler;
         private EventHandler eventHandler;
-        private DialogueHandler dialogueHandler;        
+        private DialogueHandler dialogueHandler;
+        private RecipeChest recipeChest;
 
         /*********
         ** Public methods
@@ -31,6 +32,7 @@ namespace SmartFellasMod
             eventHandler = new EventHandler(this.Monitor);
             dialogueHandler = new DialogueHandler(this.Monitor);
             blockingHandler = new BlockingHandler(this.Monitor);
+            recipeChest = new RecipeChest(this.Monitor);
 
 
 
@@ -60,6 +62,8 @@ namespace SmartFellasMod
             helper.Events.Display.RenderedHud += blockingHandler.RenderEnemyLeftHud;
             helper.Events.Display.RenderedHud += oxygenManager.RenderOxygenHud;
             helper.Events.Input.ButtonPressed += dialogueHandler.OnButtonPressed;
+
+            GameLocation.RegisterTileAction("SmartFellas_LearnRecipe", recipeChest.LearnRecipe);
 
             // Create the console command
             helper.ConsoleCommands.Add(

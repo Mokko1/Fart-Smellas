@@ -99,6 +99,12 @@ namespace SmartFellasMod
                 KillCurrentMonsters(warpedEvent.NewLocation);
                 SpawnFourthMonsters();
             }
+            else if (warpedEvent.NewLocation.Name == $"{ModConstants.ContentPackId}_Mountain_Cave" && !locationsSpawned["Mountain_Cave"])
+            {
+                locationsSpawned["Mountain_Cave"] = true;
+                KillCurrentMonsters(warpedEvent.NewLocation);
+                SpawnCaveMonsters();
+            }
             ModConstants.EnemyMapLoaded = EnemyLoadingState.LOADING;
         }
 
@@ -176,6 +182,28 @@ namespace SmartFellasMod
             SpawnRockGolem(2750, 750);
             SpawnRockGolem(2450, 300);
             SpawnRockGolem(2750, 1600);
+        }
+
+        /// <summary>
+        /// Spawn rock golems on the cave mountain map
+        /// </summary>
+        public void SpawnCaveMonsters()
+        {
+            Monitor.Log("Player Position: " + Game1.player.Position, LogLevel.Debug);
+            //Player starts off Mountain Cave map at X:1856 Y:2496
+            
+            SpawnRockGolem(650, 1500);
+            SpawnRockGolem(750, 1750);
+            SpawnRockGolem(1750, 1900);
+            SpawnRockGolem(1100, 1200);
+            SpawnRockGolem(400, 1150);
+            SpawnRockGolem(350, 450);
+            SpawnRockGolem(900, 600);
+            SpawnRockGolem(1700, 700);
+            SpawnRockGolem(2300, 550);
+            SpawnRockGolem(2700, 750);
+            SpawnRockGolem(2500, 1450);
+            SpawnRockGolem(2300, 1850);
         }
 
         /// <summary>
