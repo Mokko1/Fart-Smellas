@@ -28,11 +28,12 @@ namespace SmartFellasMod
             oxygenManager = new OxygenManager(this.Monitor);
             warpCommands = new WarpCommands(this.Monitor);
             playerWarpHandler = new PlayerWarpHandler(this.Monitor);
-            rockHandler = new RockHandler(this.Monitor);
+            rockHandler = new RockHandler(this.Monitor,helper);
             eventHandler = new EventHandler(this.Monitor);
             dialogueHandler = new DialogueHandler(this.Monitor);
             blockingHandler = new BlockingHandler(this.Monitor);
             recipeChest = new RecipeChest(this.Monitor);
+
 
 
             // Path to the assets mod
@@ -56,6 +57,7 @@ namespace SmartFellasMod
             helper.Events.GameLoop.UpdateTicked += rockHandler.OnUpdateTicked; 
             helper.Events.GameLoop.UpdateTicked += blockingHandler.OnUpdateTicked;
             helper.Events.Player.Warped += eventHandler.OnPlayerWarped;
+            helper.Events.Player.InventoryChanged += rockHandler.OnInventoryChanged;
 
             helper.Events.Display.RenderedHud += blockingHandler.RenderEnemyLeftHud;
             helper.Events.Display.RenderedHud += oxygenManager.RenderOxygenHud;
@@ -73,15 +75,19 @@ namespace SmartFellasMod
             // used to teleport to new area BaseCamp
             helper.ConsoleCommands.Add("player_warp_camp", "Warps the player to your custom area.\n\nUsage: player_warp_camp", warpCommands.WarpToCustomArea);
 
+            //set up variables
+           
         }
+
+       
 
         //private void FertilizeGround()
         //{
 
 
-            //var farm = Game1.getFarm();
-            //var farmFurniture = farm.furniture;
-            //this.Monitor.Log(farmFurniture[0].name);
+        //var farm = Game1.getFarm();
+        //var farmFurniture = farm.furniture;
+        //this.Monitor.Log(farmFurniture[0].name);
         //}
 
 

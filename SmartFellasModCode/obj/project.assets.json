@@ -38,24 +38,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Ben\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\yusef\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Ben\\Documents\\GitHub\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
+      "projectUniqueName": "C:\\Users\\yusef\\Documents\\Github\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
       "projectName": "SmartFellasMod",
-      "projectPath": "C:\\Users\\Ben\\Documents\\GitHub\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
-      "packagesPath": "C:\\Users\\Ben\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Ben\\Documents\\GitHub\\Fart-Smellas\\SmartFellasModCode\\obj\\",
+      "projectPath": "C:\\Users\\yusef\\Documents\\Github\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
+      "packagesPath": "C:\\Users\\yusef\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\yusef\\Documents\\Github\\Fart-Smellas\\SmartFellasModCode\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\Ben\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\yusef\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -110,7 +105,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318\\RuntimeIdentifierGraph.json"
       }
     }
   }

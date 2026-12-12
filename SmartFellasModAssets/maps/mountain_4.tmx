@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="left-down" width="48" height="32" tilewidth="16" tileheight="16" infinite="0" nextlayerid="12" nextobjectid="1">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="left-down" width="48" height="32" tilewidth="16" tileheight="16" infinite="0" nextlayerid="12" nextobjectid="2">
  <properties>
   <property name="LocationContext" value="SmartFellas.AscensionCode.Content_AlwaysSnow"/>
   <property name="Outdoors" type="bool" value="true"/>
-  <property name="OxygenDeprivation" type="float" value="0.7"/>
+  <property name="OxygenDeprivation" type="float" value="1.7"/>
   <property name="Warp" value="1 31 SmartFellas.AscensionCode.Content_Mountain_3 21 1 2 31 SmartFellas.AscensionCode.Content_Mountain_3 22 1 3 31 SmartFellas.AscensionCode.Content_Mountain_3 23 1 0 17 SmartFellas.AscensionCode.Content_Mountain_Peak 21 30 0 18 SmartFellas.AscensionCode.Content_Mountain_Peak 22 30"/>
  </properties>
  <tileset firstgid="1" source="spring_outdoorsTileSheet.tsx"/>
@@ -19,7 +19,7 @@
   <image source="custom_spritesheet.png" width="80" height="80"/>
  </tileset>
  <tileset firstgid="7135" source="winter_beach.tsx"/>
- <layer id="11" name="Back-1" width="48" height="32" visible="0">
+ <layer id="11" name="Back-1" width="48" height="32">
   <data encoding="csv">
 4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,
 4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,
@@ -55,7 +55,7 @@
 4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101
 </data>
  </layer>
- <layer id="1" name="Back" width="48" height="32" visible="0">
+ <layer id="1" name="Back" width="48" height="32">
   <data encoding="csv">
 4101,4101,4101,4101,4101,4101,4101,4101,4101,4190,4331,4192,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,
 4101,4101,4101,4101,4101,4101,4101,4101,4101,4215,4331,4217,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,4101,2352,2352,2352,2352,2352,2352,2352,2352,2352,2352,2352,4101,4101,
@@ -127,7 +127,7 @@
 4395,0,0,0,4390,4364,4365,4364,4365,4364,4365,4364,4365,4364,4365,2389,2389,2389,2389,2390,2389,2389,2389,2389,2389,2389,2390,2389,2389,2390,2389,2389,2389,2390,2389,2389,2389,2389,2390,2389,2390,2389,2390,2389,2389,2390,2391,4106
 </data>
  </layer>
- <layer id="5" name="Paths" width="48" height="32" visible="0">
+ <layer id="5" name="Paths" width="48" height="32">
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
@@ -163,7 +163,7 @@
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 </data>
  </layer>
- <layer id="7" name="Front" width="48" height="32" visible="0">
+ <layer id="7" name="Front" width="48" height="32">
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,4191,0,3989,3990,3991,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2147489298,0,0,0,0,0,0,0,0,2036,2037,
 0,0,0,0,0,0,4788,0,0,0,0,0,4014,4015,4016,0,0,0,0,0,0,0,0,0,0,0,0,2147489298,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2061,2062,
@@ -199,7 +199,7 @@
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 </data>
  </layer>
- <layer id="9" name="AlwaysFront" width="48" height="32" visible="0">
+ <layer id="9" name="AlwaysFront" width="48" height="32">
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
@@ -236,7 +236,13 @@
 </data>
  </layer>
  <objectgroup id="2" name="Back"/>
- <objectgroup id="4" name="Buildings"/>
+ <objectgroup id="4" name="Buildings">
+  <object id="1" name="TileData" x="208" y="448" width="16" height="16">
+   <properties>
+    <property name="Action" value="MineSign Elevation: 3170 ft"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup id="6" name="Paths"/>
  <objectgroup id="8" name="Front"/>
  <objectgroup id="10" name="AlwaysFront"/>
