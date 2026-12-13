@@ -20,3 +20,11 @@
 # Operating System files
 .DS_Store
 Thumbs.db
+SmartFellasModCode/obj/SmartFellasMod.csproj.nuget.g.props
+SmartFellasModCode/obj/project.assets.json
+SmartFellasModCode/obj/Debug/net6.0/SmartFellasMod.sourcelink.json
+SmartFellasModCode/obj/Debug/net6.0/SmartFellasMod.GeneratedMSBuildEditorConfig.editorconfig
+SmartFellasModCode/obj/Debug/net6.0/SmartFellasMod.dll
+SmartFellasModCode/obj/Debug/net6.0/SmartFellasMod.AssemblyInfo.cs
+SmartFellasModCode/bin/Debug/net6.0/SmartFellasMod.dll
+SmartFellasModCode/bin/Debug/net6.0/SmartFellasMod 1.0.0.zip

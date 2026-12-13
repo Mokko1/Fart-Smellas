@@ -4,6 +4,7 @@ using Microsoft.Xna.Framework.Input;
 using StardewModdingAPI;
 using StardewModdingAPI.Events;
 using StardewValley;
+using StardewValley.Menus;
 using StardewValley.Monsters;
 using StardewValley.Objects;
 using StardewValley.Pathfinding;
@@ -48,7 +49,9 @@ namespace SmartFellasMod
             else if (Game1.currentLocation.Name == ModConstants.ContentPackId + "_Mountain_3")
                 CheckMap(new Vector2[] { new(22, 6), new(22, 7) });               
             else if (Game1.currentLocation.Name == ModConstants.ContentPackId + "_Mountain_4")
-                CheckMap(new Vector2[] { new(1, 17), new(2, 17), new(1, 18), new(2, 18) });   
+                CheckMap(new Vector2[] { new(1, 17), new(2, 17), new(1, 18), new(2, 18) });
+            else if (Game1.currentLocation.Name == ModConstants.ContentPackId + "_Mountain_Cave")
+                CheckMap(new Vector2[] { new(27, 26), new(28, 26), new(29, 26) });
             else
                 ModConstants.EnemyMapLoaded = EnemyLoadingState.LOADED;
         }
@@ -80,7 +83,7 @@ namespace SmartFellasMod
             if (!currentLocation.Contains("SmartFellas"))
                 return;
             currentLocation = currentLocation.Substring(currentLocation.LastIndexOf("SmartFellas.AscensionCode.Content_") + 34);
-            string[] validLocations = { "Mountain_1", "Mountain_2", "Mountain_3", "Mountain_4" };
+            string[] validLocations = { "Mountain_1", "Mountain_2", "Mountain_3", "Mountain_4", "Mountain_Cave" };
 
             if (!validLocations.Contains(currentLocation) || monsterCount == 0)
                 return;
@@ -89,7 +92,15 @@ namespace SmartFellasMod
             int screenHeight = Game1.graphics.GraphicsDevice.Viewport.Height;
             int screenWidth = Game1.graphics.GraphicsDevice.Viewport.Width;
 
+
             Vector2 offset = new(screenWidth / 2, screenHeight/11.0f);
+
+            // Find the toolbar, the UI needs to shift depending on if it's at the top or bottom of the screen.
+            Toolbar? toolbar = Game1.onScreenMenus.OfType<Toolbar>().FirstOrDefault();
+            if (toolbar == null || Game1.activeClickableMenu != null || toolbar.yPositionOnScreen > (Game1.uiViewport.Height / 2))
+                offset.Y -= 100;
+
+            double holderWidth = .7 + .3 * monsterCount.ToString().Length;
 
             // Blank pixel for displaying the actual moving bar
             Texture2D pixelTexture = new Texture2D(Game1.graphics.GraphicsDevice, 1, 1);
@@ -106,7 +117,7 @@ namespace SmartFellasMod
                 color: Color.White,
                 rotation: 0,
                 origin: Vector2.Zero,
-                scale: new Vector2(1.0f, 1.0f),
+                scale: new Vector2((float) holderWidth, 1.0f),
                 effects: SpriteEffects.None,
                 layerDepth: 0
             );
