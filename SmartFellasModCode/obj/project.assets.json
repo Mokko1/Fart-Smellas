@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net6.0": {
       "Pathoschild.Stardew.ModBuildConfig/4.4.0": {
@@ -38,19 +38,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\yusef\\.nuget\\packages\\": {}
+    "C:\\Users\\Ben\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\yusef\\Documents\\Github\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
+      "projectUniqueName": "C:\\Users\\Ben\\Documents\\GitHub\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
       "projectName": "SmartFellasMod",
-      "projectPath": "C:\\Users\\yusef\\Documents\\Github\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
-      "packagesPath": "C:\\Users\\yusef\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\yusef\\Documents\\Github\\Fart-Smellas\\SmartFellasModCode\\obj\\",
+      "projectPath": "C:\\Users\\Ben\\Documents\\GitHub\\Fart-Smellas\\SmartFellasModCode\\SmartFellasMod.csproj",
+      "packagesPath": "C:\\Users\\Ben\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Ben\\Documents\\GitHub\\Fart-Smellas\\SmartFellasModCode\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\yusef\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Ben\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -62,6 +67,7 @@
       },
       "frameworks": {
         "net6.0": {
+          "framework": "net6.0",
           "targetAlias": "net6.0",
           "projectReferences": {}
         }
@@ -76,10 +82,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net6.0": {
+        "framework": "net6.0",
         "targetAlias": "net6.0",
         "dependencies": {
           "Pathoschild.Stardew.ModBuildConfig": {
@@ -103,7 +110,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101\\RuntimeIdentifierGraph.json"
       }
     }
   }
