@@ -11,9 +11,6 @@ namespace SmartFellasMod
     {
         private readonly IMonitor Monitor;
 
-        public Texture2D skullHUDTexture;
-        public Texture2D skullbackgroundHUDTexture;
-
         public RecipeChest(IMonitor monitor)
         {
             this.Monitor = monitor;
